@@ -117,5 +117,7 @@ pokemon_cache/                cached official Pokemon images, generated at runti
 
 ## 만든이 / License
 원본 : https://github.com/hyeonheebee/memory-cat.git 심현희 (@hyeonheebee) + Claude 🐾 · [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+
 편집 : 김준모 (@moejunkim)
 
