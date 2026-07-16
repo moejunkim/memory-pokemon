@@ -114,9 +114,4 @@ pokemon_cache/                cached official Pokemon images, generated at runti
 
 설치 환경에 따라 예상하지 못한 이슈가 있을 수 있습니다.  
 써보다가 포켓몬 이미지가 안 뜨거나, 실행이 잘 안 되면 이슈로 알려주세요. 
-[피드백 제보 링크](https://forms.gle/yeboaGjzpfzaqWAJA)
-
-## 만든이 / License
-
-심현희 ([@hyeonheebee](https://github.com/hyeonheebee)) + Claude 🐾 · [MIT](LICENSE)
 
