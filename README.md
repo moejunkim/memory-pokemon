@@ -81,7 +81,7 @@ Windows에서는 `windows/` 폴더의 `README.txt`를 참고해주세요.
 git clone https://github.com/hyeonheebee/memory-cat.git
 cd memory-cat
 pip install pyside6 psutil requests
-pythonw windows\windows_cat.pyw
+pythonw windows\windows_pokemon.pyw
 ```
 
 Python 없이 `.exe`로 사용하고 싶다면 아래 스크립트로 `.exe`를 만들 수 있어요.
@@ -103,12 +103,12 @@ windows\build_exe.bat
 
 ## Project structure
 ```
-desktop_cat.py             macOS app, built with PyObjC
-metrics.py                 disk and memory metrics helper (macOS)
-pokemon_assets.py          Pokemon image URL mapping and cache helper
-windows/windows_cat.pyw    Windows app, built with PySide6
-windows/pokemon_assets.py  Windows-local copy of the cache helper
-pokemon_cache/             cached official Pokemon images, generated at runtime
+desktop_pokemon.py            macOS app, built with PyObjC
+metrics.py                    disk and memory metrics helper (macOS)
+pokemon_assets.py             Pokemon image URL mapping and cache helper
+windows/windows_pokemon.pyw   Windows app, built with PySide6
+windows/pokemon_assets.py     Windows-local copy of the cache helper
+pokemon_cache/                cached official Pokemon images, generated at runtime
 ```
 
 ## Privacy / 개인정보

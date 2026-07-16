@@ -8,8 +8,8 @@ python3 -m venv .venv
 ./.venv/bin/python -m pip install -q -r requirements.txt
 
 PY="$(pwd)/.venv/bin/python"
-APP="$(pwd)/desktop_cat.py"
-LABEL="com.memorycat.desktop"
+APP="$(pwd)/desktop_pokemon.py"
+LABEL="com.memorypokemon.desktop"
 PLIST="$HOME/Library/LaunchAgents/$LABEL.plist"
 mkdir -p "$HOME/Library/LaunchAgents"
 
@@ -23,8 +23,8 @@ cat > "$PLIST" <<EOF
     <array><string>$PY</string><string>$APP</string></array>
     <key>WorkingDirectory</key><string>$(pwd)</string>
     <key>RunAtLoad</key><true/>
-    <key>StandardOutPath</key><string>$(pwd)/cat.log</string>
-    <key>StandardErrorPath</key><string>$(pwd)/cat.log</string>
+    <key>StandardOutPath</key><string>$(pwd)/pokemon.log</string>
+    <key>StandardErrorPath</key><string>$(pwd)/pokemon.log</string>
 </dict>
 </plist>
 EOF

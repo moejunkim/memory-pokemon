@@ -1,4 +1,4 @@
-# macOS 앱 실행에 필요 (desktop_cat.py)
+# macOS 앱 실행에 필요 (desktop_pokemon.py)
 psutil
 pyobjc-framework-Cocoa
 requests

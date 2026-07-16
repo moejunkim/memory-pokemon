@@ -6,12 +6,13 @@ C: 드라이브 사용률(%)을 포켓몬 도감번호로 보고 같은 번호�
 예: 1% -> No.0001, 25% -> No.0025.
 
 [ 폴더 구성 ]
-  windows_cat.pyw      ... 본체
+  windows_pokemon.pyw  ... 본체
   pokemon_assets.py    ... 포켓몬 이미지 URL/캐시 헬퍼
   pokemon_cache\       ... 공식 이미지 캐시 (자동 생성)
   config.json          ... 설정 (자동 생성)
   requirements.txt     ... 필요한 패키지
   build_exe.bat        ... (선택) exe 만들기
+  psyduck_icon.ico     ... exe 아이콘
 
 ────────────────────────────────────────
 방법 A. 파이썬으로 실행 (간단)
@@ -26,13 +27,13 @@ C: 드라이브 사용률(%)을 포켓몬 도감번호로 보고 같은 번호�
        pip install pyside6 psutil requests
 
 3) 실행
-   - windows_cat.pyw 더블클릭
-   - 안 뜨면 cmd에서 pythonw windows_cat.pyw 실행
+   - windows_pokemon.pyw 더블클릭
+   - 안 뜨면 cmd에서 pythonw windows_pokemon.pyw 실행
 
 ────────────────────────────────────────
 켤 때 자동 실행되게 하기 (선택)
 ────────────────────────────────────────
-1) windows_cat.pyw 우클릭 -> "바로 가기 만들기"
+1) windows_pokemon.pyw 우클릭 -> "바로 가기 만들기"
 2) Win + R -> 입력: shell:startup -> 엔터
 3) 열린 시작프로그램 폴더에 방금 만든 바로 가기를 옮겨 넣기
 

@@ -7,7 +7,6 @@ __pycache__/
 config.json
 pokemon_cache/
 *.log
-cat.log
 
 # 빌드 / 배포 산출물
 build/
