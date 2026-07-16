@@ -17,17 +17,11 @@ macOS와 Windows를 지원합니다.
 <table>
   <tr>
     <td align="center">
-      <img src="./cute.png" width="260"><br>
-      <sub>디스크 사용률과 같은 번호의 포켓몬 표시</sub>
+      <img src="./widget.png" width="240"><br>
+      <sub>디스크 사용률과 같은 번호의 포켓몬 표시 (디스크 69% → No.0069)</sub>
     </td>
     <td align="center">
-      <img src="./simple.png" width="260"><br>
-      <sub>공식 도감 이미지를 캐시해서 표시</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" colspan="2">
-      <img src="./context-menu.png" width="400"><br>
+      <img src="./context-menu.png" width="300"><br>
       <sub>우클릭으로 디스크, RAM, 메모리 많이 쓰는 앱과 크기를 확인할 수 있습니다</sub>
     </td>
   </tr>
