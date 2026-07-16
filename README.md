@@ -60,9 +60,9 @@ macOS와 Windows를 지원합니다.
 
 ## Installation — macOS
 ```bash
-git clone https://github.com/hyeonheebee/memory-cat.git
-cd memory-cat
-./install_mac.command        
+git clone https://github.com/moejunkim/memory-pokemon.git
+cd memory-pokemon
+./install_mac.command
 ```
 `install_mac.command`는 더블클릭해서 실행해도 됩니다.
 Python 3.9 이상이 설치되어 있으면, 가상환경을 만들고 필요한 의존성을 설치한 뒤 앱을 실행합니다.
@@ -78,8 +78,8 @@ Python 3.9 이상이 설치되어 있으면, 가상환경을 만들고 필요한
 Windows에서는 `windows/` 폴더의 `README.txt`를 참고해주세요.
 간단히 실행하려면:
 ```bat
-git clone https://github.com/hyeonheebee/memory-cat.git
-cd memory-cat
+git clone https://github.com/moejunkim/memory-pokemon.git
+cd memory-pokemon
 pip install pyside6 psutil requests
 pythonw windows\windows_pokemon.pyw
 ```
