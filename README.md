@@ -115,3 +115,7 @@ pokemon_cache/                cached official Pokemon images, generated at runti
 설치 환경에 따라 예상하지 못한 이슈가 있을 수 있습니다.  
 써보다가 포켓몬 이미지가 안 뜨거나, 실행이 잘 안 되면 이슈로 알려주세요. 
 
+## 만든이 / License
+원본 : https://github.com/hyeonheebee/memory-cat.git 심현희 (@hyeonheebee) + Claude 🐾 · [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+편집 : 김준모 (@moejunkim)
+
